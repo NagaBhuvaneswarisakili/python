@@ -1,0 +1,67 @@
+#Append:
+l1=[2,3,4,5]
+l1.append(6)
+print(l1)#[2, 3, 4, 5, 6]
+
+l1=["Bhuvana","Raju","nandda"]
+l1.append("Ram")
+print(l1)#['Bhuvana', 'Raju', 'nandda', 'Ram']
+
+l2=["a","b","c","d"]
+l2.append(3)
+print(l2)#['a', 'b', 'c', 'd', 3]
+
+#nested list:
+l2=[1,2,3,4,5]
+l2.append(['a','b'])
+print(l2)#[1, 2, 3, 4, 5, ['a', 'b']]
+
+l3=[25.4,43.5,43]
+l3.append([2,32])
+print(l3)#[25.4, 43.5, 43, [2, 32]]
+
+l3=["Bhuvana","ram","nandda"]
+l4=(1,2,3,4,5,6,7,8)
+l3.append(l4)
+print(l3)#['Bhuvana', 'ram', 'nandda', (1, 2, 3, 4, 5, 6, 7, 8)
+
+l2=[1,3,[4,3]]
+l2[2].append(['bhuvana'])
+print(l2)#[1, 3, [4, 3, ['bhuvana']]]
+
+
+#extend:
+l1=["Bhuvana","nandda"]
+l1.extend("hello")
+print(l1)#['Bhuvana', 'nandda', 'h', 'e', 'l', 'l', 'o']
+
+l1=["Bhuvana","nandda"]
+l1.extend(["hello"])
+print(l1)#['Bhuvana', 'nandda', 'hello']
+
+l1=[1,2,3,4,[]]
+l1[-1].extend(['apple','banana'])
+print(l1)#[1, 2, 3, 4, ['apple', 'banana']]
+
+l2=[1,2,3,4,5,6,7,8]
+l2.extend([9,10,11])
+print(l2)#[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+
+#Insert:
+l1=[1,2,3,4]
+l1.insert(1,"two")
+print(l1)#[1, 'two', 2, 3, 4]
+
+print(l1.insert(0,"one"))#None
+
+l1=[1,2,3,['a']]
+l1[-1].insert(1,"b")
+print(l1)#[1, 2, 3, ['a', 'b']]
+
+l1=[1,2,3,4]
+l1.insert(3,[1,2,3])
+print(l1)#[1, 2, 3, [1, 2, 3], 4]
+
+l1=[1,2,3,4]
+l1.insert(-15,[1,2])
+print(l1)#[[1, 2], 1, 2, 3, 4]
